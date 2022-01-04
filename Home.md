@@ -14,6 +14,10 @@ First, to be able to use the extension, install it into the CKAN instance. For t
 
 Having the extension installed on CKAN, the changes made can be checked. 
 
+Development
+--------
+Since the overriding process in CKAN is complex, the [Development Page](Development) provides the needed steps and information to support all the development for quicker and improved coding. 
+
 Notes
 --------
-Have in mind that mixing with core components ok CKAN can bring several errors, so please, test it locally before pushing them [Installation Page](Installation).
+Have in mind that mixing with core components ok CKAN can bring several errors, so please, test it locally before pushing them (use [Installation Page](Installation) to guide you with the installation).
